@@ -1,8 +1,7 @@
 {
-  "name": "2",
+  "name": "brio-tools",
   "version": "1.0.0",
-  "description": "This repository contains the Database Management System (DBMS) project for the course CS1211 at RV University.",
-  "main": "build_ppt.js",
+  "description": "Helper scripts for the Brio DBMS project",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "ingest:pdfs": "node tools/ingest-pdfs.js"

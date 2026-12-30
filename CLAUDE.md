@@ -25,7 +25,8 @@
 ## Project Structure
 - `sql/`: Schema (`01_DDL.sql`), Seed (`02_DML.sql`), Queries (`03_QUERIES.sql`), Views/Triggers (`04_VIEWS_TRIGGERS_TRANSACTIONS.sql`).
 - `website/`: Express server (`server.js`) and static frontend (`public/`).
-- `report/`: Project documentation (LaTeX/PDF).
+- `report/`: Project report and study notes (LaTeX/PDF).
+- `docs/`: ER diagram, design notes and README pictures.
 - `tools/`: Utility scripts (e.g., `ingest-pdfs.js`).
 
 ## Conventions
